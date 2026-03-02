@@ -4,8 +4,7 @@ Bulk export Google Docs from Google Drive using the Drive API.
 
 - Exports each Google Doc to one or more formats (`markdown`, `docx`, `pdf`, `htmlzip`)
 - Supports bulk listing with Drive query filters
-- Handles large export failures cleanly (`exportSizeLimitExceeded`)
-- Produces run manifests and a dedicated `too_large.json` report
+- Handles large export failures cleanly (`exportSizeLimitExceeded`) and save them to `too_large.json` report. 
 
 ## Why this name
 
