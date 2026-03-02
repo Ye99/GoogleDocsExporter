@@ -276,7 +276,7 @@ def export_bytes_with_retry(
             sleep_seconds = 2 ** (attempt - 1)
             reason = details["reason"] or "unknown"
             print(
-                f"  retry {attempt}/{max_attempts - 1} after HTTP {details['status']} ({reason}, {sleep_seconds}s)"
+                f"  attempt {attempt}/{max_attempts} failed — HTTP {details['status']} ({reason}), retrying in {sleep_seconds}s"
             )
             time.sleep(sleep_seconds)
 
