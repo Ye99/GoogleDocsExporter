@@ -1,0 +1,13 @@
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+
+# Local OAuth secrets/tokens
+credentials.json
+token.json
+*.credentials.json
+*.token.json
+
+# Local export output (may contain doc metadata/links)
+google_docs_export/
